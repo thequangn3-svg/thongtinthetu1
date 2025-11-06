@@ -1,0 +1,16 @@
+{
+  "Name": "BodyInfo",
+  "DisplayName": "Hiển Thị Thông Tin Thể Tu",
+  "GameVersion": 0.9911,
+  "Version": 0.6,
+  "Desc": "[作者]\r\n    DSLM\r\n[简介]\r\nHiển thị thông tin liên quan đến công pháp thể tu trong phần Trợ giúp\nHiện tại hỗ trợ các chức năng:\n- Hiển thị tất cả các công pháp thể tu có thể mang theo Bí Thể và các tộc có thể tu luyện Bí Thể đó, bao gồm cả công pháp từ MOD\n- Phân loại từng tộc có thể tu luyện Bí Thể nào và yêu cầu từ khóa của từng Bí Thể",
+  "Author": "Đại Thế Lạc Mạc",
+  "UIPackage": null,
+  "ID": "2127228585",
+  "Flag": 1766970768,
+  "Tags": ["Chức năng", "Tiện ích", "Loại trừ Thiên giới"],
+  "IncreasedDesc": "",
+  "IsInsideCreat": false,
+  "Previews": [],
+  "ParentModInfo": null
+}

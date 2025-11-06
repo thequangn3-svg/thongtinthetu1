@@ -1,0 +1,128 @@
+<Helps>
+  <List>
+    <Help Name="BodyInfo">
+      <Title>Thông Tin Thể Tu (MOD)</Title>
+      <Text>
+        <![CDATA[
+         Hiển thị thông tin liên quan đến thể tu, xem chi tiết ở các mục phân loại.
+        ]]>
+      </Text>
+    </Help>
+
+    <Help Name="BI1" Root="BodyInfo">
+      <Title>Chủng Tộc Phù Hợp Với Bí Thể</Title>
+      <Text>
+        <![CDATA[
+         Nếu bạn thấy dòng chữ này, chứng tỏ MOD đã gặp sự cố...
+        ]]>
+      </Text>
+    </Help>
+
+    <Help Name="RaceSuperBody">
+      <Title>Bí Thể Phù Hợp Theo Chủng Tộc (MOD)</Title>
+      <Text>
+        <![CDATA[
+         Hiển thị các Bí Thể mà từng chủng tộc có thể thích ứng, cùng với yêu cầu bộ phận và từ khóa – xem chi tiết ở mục phân loại.
+         Con số sau từ khóa biểu thị số lượng từ khóa cần thiết cho mỗi tầng của Bí Thể.
+        ]]>
+      </Text>
+    </Help>
+
+    <Help Name="RSB1" Root="RaceSuperBody">
+      <Title>Chủng Tộc 1</Title>
+      <Text>
+        <![CDATA[
+         Nếu bạn thấy dòng chữ này, chứng tỏ MOD đã gặp sự cố...
+        ]]>
+      </Text>
+    </Help>
+    <Help Name="RSB2" Root="RaceSuperBody">
+      <Title>Chủng Tộc 2</Title>
+      <Text>
+        <![CDATA[
+         Nếu bạn thấy dòng chữ này, chứng tỏ MOD đã gặp sự cố...
+        ]]>
+      </Text>
+    </Help>
+    <Help Name="RSB3" Root="RaceSuperBody">
+      <Title>Chủng Tộc 3</Title>
+      <Text>
+        <![CDATA[
+         Nếu bạn thấy dòng chữ này, chứng tỏ MOD đã gặp sự cố...
+        ]]>
+      </Text>
+    </Help>
+    <Help Name="RSB4" Root="RaceSuperBody">
+      <Title>Chủng Tộc 4</Title>
+      <Text>
+        <![CDATA[
+         Nếu bạn thấy dòng chữ này, chứng tỏ MOD đã gặp sự cố...
+        ]]>
+      </Text>
+    </Help>
+    <Help Name="RSB5" Root="RaceSuperBody">
+      <Title>Chủng Tộc 5</Title>
+      <Text>
+        <![CDATA[
+         Nếu bạn thấy dòng chữ này, chứng tỏ MOD đã gặp sự cố...
+        ]]>
+      </Text>
+    </Help>
+    <Help Name="RSB6" Root="RaceSuperBody">
+      <Title>Chủng Tộc 6</Title>
+      <Text>
+        <![CDATA[
+         Nếu bạn thấy dòng chữ này, chứng tỏ MOD đã gặp sự cố...
+        ]]>
+      </Text>
+    </Help>
+    <Help Name="RSB7" Root="RaceSuperBody">
+      <Title>Chủng Tộc 7</Title>
+      <Text>
+        <![CDATA[
+         Nếu bạn thấy dòng chữ này, chứng tỏ MOD đã gặp sự cố...
+        ]]>
+      </Text>
+    </Help>
+    <Help Name="RSB8" Root="RaceSuperBody">
+      <Title>Chủng Tộc 8</Title>
+      <Text>
+        <![CDATA[
+         Nếu bạn thấy dòng chữ này, chứng tỏ MOD đã gặp sự cố...
+        ]]>
+      </Text>
+    </Help>
+    <Help Name="RSB9" Root="RaceSuperBody">
+      <Title>Chủng Tộc 9</Title>
+      <Text>
+        <![CDATA[
+         Nếu bạn thấy dòng chữ này, chứng tỏ MOD đã gặp sự cố...
+        ]]>
+      </Text>
+    </Help>
+    <Help Name="RSB10" Root="RaceSuperBody">
+      <Title>Chủng Tộc 10</Title>
+      <Text>
+        <![CDATA[
+         Nếu bạn thấy dòng chữ này, chứng tỏ MOD đã gặp sự cố...
+        ]]>
+      </Text>
+    </Help>
+    <Help Name="RSB11" Root="RaceSuperBody">
+      <Title>Chủng Tộc 11</Title>
+      <Text>
+        <![CDATA[
+         Nếu bạn thấy dòng chữ này, chứng tỏ MOD đã gặp sự cố...
+        ]]>
+      </Text>
+    </Help>
+    <Help Name="RSB12" Root="RaceSuperBody">
+      <Title>Chủng Tộc 12</Title>
+      <Text>
+        <![CDATA[
+         Nếu bạn thấy dòng chữ này, chứng tỏ MOD đã gặp sự cố...
+        ]]>
+      </Text>
+    </Help>
+  </List>
+</Helps>
